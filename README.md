@@ -1,16 +1,88 @@
-# React + Vite
+# 🌐 Text Translator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Text Translator application built with React, Tailwind CSS, Axios, and RapidAPI. This app allows users to enter text in English and translate it into different languages.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Translate English text into multiple languages
+* Clean and responsive user interface
+* Built using React functional components and Hooks
+* Uses RapidAPI Translation API
+* Supports:
 
-## React Compiler
+  * 🇮🇳 Hindi
+  * 🇧🇩 Bengali
+  * 🇫🇷 French
+  * 🇪🇸 Spanish
+  * 🇩🇪 German
+  * 🇯🇵 Japanese
+  * 🇮🇹 Italian
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+* React.js
+* Tailwind CSS
+* Axios
+* RapidAPI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/text-translator.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd text-translator
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+## ⚙️ How It Works
+
+1. Enter text in English.
+2. Select a target language from the dropdown.
+3. Click the Translate button.
+4. The translated text will be displayed in the output box.
+
+## 📂 Project Structure
+
+```bash
+src/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## 📚 Learning Outcomes
+
+Through this project, I learned:
+
+* React Hooks (useState)
+* API Integration using Axios
+* Handling asynchronous requests
+* Working with RapidAPI
+* Creating responsive UI using Tailwind CSS
+
+## 🔮 Future Improvements
+
+* Add more languages
+* Copy translated text feature
+* Speech-to-text support
+* Dark/Light mode toggle
+
+Feel free to fork this project and make improvements ⭐
